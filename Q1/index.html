@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>React Components via CDN</title>
+  <!-- React and ReactDOM CDN -->
+  <script src="https://unpkg.com/react@18/umd/react.development.js" crossorigin></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js" crossorigin></script>
+  <!-- Babel for JSX support -->
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+</head>
+<body>
+  <div id="root"></div>
+
+  <script type="text/babel">
+    // Component 1
+    function Greeting() {
+      return <h1>Hello!!</h1>;
+    }
+
+    // Component 2
+    function Message() {
+      return <p>Welcome to React using CDN approach.</p>;
+    }
+
+    // Render both components
+    const root = ReactDOM.createRoot(document.getElementById('root'));
+    root.render(
+      <div>
+        <Greeting />
+        <Message />
+      </div>
+    );
+  </script>
+</body>
+</html>
